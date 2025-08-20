@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="../proyecto final/estilo/estilos.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <ul class="nav-left">
+            <li><a href="#">Menú</a></li>
+        </ul>
+        <ul class="nav-right">
+            <li><a href="#">Contactos</a></li>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="../proyecto final/login/login.php">Login</a></li>
+        </ul>   
+    </nav>
+ 
+    <!-- Carrusel de imágenes -->
+    <div class="carrusel">
+        <img src="img/carrucel1.jpeg" class="slide active">
+        <img src="img/carrucel2.jpg" class="slide">
+        <img src="img/carrucel3.jpg" class="slide">
+    </div>
+<!-- index.html -->
+<div class="centralinfo">
+    <h2>Bienvenido a Mentes digitales</h2>
+    <p>Somos una empresa de consultoría informática, especializada en software.</p>
+</div>
+
+<div class="info2">
+    <p>
+        En Mentes digitales, somos una firma de consultoría informática apasionada por transformar 
+        ideas en soluciones tecnológicas eficientes. Nos especializamos en el desarrollo de software a medida, 
+        adaptado a las necesidades específicas de cada cliente, combinando innovación, funcionalidad y escalabilidad.
+    </p>
+
+    <div class="info-img">
+        <img src="img/info2-1.jpg" alt="">
+        <img src="img/info2-2.jpg" alt="">
+        <img src="img/info2-3.png" alt="">
+    </div>
+</div>
+<div class="container">
+        <div class="carousel-wrapper">
+            <div class="carousel left">
+                <!-- Ítems iniciales, se barajarán y duplicarán en JS -->
+                <div class="carousel-item">React</div>
+                <div class="carousel-item">.NET</div>
+                <div class="carousel-item">Python</div>
+                <div class="carousel-item">C#</div>
+                <div class="carousel-item">Rails</div>
+                <div class="carousel-item">Node.js</div>
+                <div class="carousel-item">JavaScript</div>
+                <div class="carousel-item">Swift</div>
+                <div class="carousel-item">Angular</div>
+                <div class="carousel-item">PHP</div>
+                <div class="carousel-item">Android</div>
+                <div class="carousel-item">iOS</div>
+                <div class="carousel-item">Go</div>
+            </div>
+        </div>
+        <div class="carousel-wrapper">
+            <div class="carousel right">
+                <!-- Ítems iniciales, se barajarán y duplicarán en JS -->
+                <div class="carousel-item">React</div>
+                <div class="carousel-item">.NET</div>
+                <div class="carousel-item">Python</div>
+                <div class="carousel-item">C#</div>
+                <div class="carousel-item">Rails</div>
+                <div class="carousel-item">Node.js</div>
+                <div class="carousel-item">JavaScript</div>
+                <div class="carousel-item">Swift</div>
+                <div class="carousel-item">Angular</div>
+                <div class="carousel-item">PHP</div>
+                <div class="carousel-item">Android</div>
+                <div class="carousel-item">iOS</div>
+                <div class="carousel-item">Go</div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+
+    <div class="are_we">
+        <h1>¿Quienes somos nosotros?</h1>
+        <div class="iamges_are_we">
+            <img src="img/are_we1.png" alt="">
+            <img src="img/are_we2.png" alt="">
+            <img src="img/are_we3.png" alt="">
+        </div>
+    </div>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const intervalTime = 3000;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.remove('active');
+            slide.style.opacity = '0';
+        });
+        slides[index].classList.add('active');
+        slides[index].style.opacity = '1';
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    showSlide(currentSlide);
+    setInterval(nextSlide, intervalTime);
+</script>
+    <script src="js/carrusel.js"></script>
+</body>
+</html>
